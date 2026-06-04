@@ -24,6 +24,8 @@ html, body {
   padding: 14px 8px;
   background: #f7f7f7;
   border-right: 1px solid #e5e5e5;
+  display: flex;
+  flex-direction: column;
 }
 #sidebar h3 {
   font-size: 10px;
@@ -55,6 +57,14 @@ html, body {
 .op-btn.active { background: #48C3A8; color: white; border-color: #3aaf96; font-weight: 600; }
 .op-btn.active .n { color: rgba(255,255,255,0.65); }
 #plot { flex: 1; min-width: 0; overflow: hidden; }
+#credit {
+  margin-top: auto;
+  padding: 10px 3px 4px;
+  font-size: 10px;
+  color: #bbb;
+}
+#credit a { color: #bbb; text-decoration: none; }
+#credit a:hover { color: #555; text-decoration: underline; }
 </style>
 </head>
 <body>
@@ -79,6 +89,7 @@ html, body {
     <button id="btn-O15" class="op-btn" onclick="switchTo('O15')" title="Transplantace jater">Transplantace jater <span class="n">(2)</span></button>
     <button id="btn-O16" class="op-btn" onclick="switchTo('O16')" title="Transplantace ledviny">Transplantace ledviny <span class="n">(5)</span></button>
     <button id="btn-O0" class="op-btn" onclick="switchTo('O0')" title="Ostatní operace">Ostatní <span class="n">(144)</span></button>
+    <div id="credit"><a href="https://github.com/LenkaV" target="_blank">github.com/LenkaV</a></div>
   </div>
   <div id="plot"></div>
 </div>
